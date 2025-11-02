@@ -1,0 +1,25 @@
+{
+    "name": "John Barrett",
+    "age": 42,
+    "address": {
+        "street": "Erin Mission",
+        "city": "Lake Pamelaberg",
+        "state": "Oklahoma",
+        "zip": "03049"
+    },
+    "contact": {
+        "phone": "870-340-8296",
+        "servicePhone": "800788412"
+    },
+    "birthday": "1983-19-05",
+    "ip": "55.99.81.114",
+    "foo": "bar",
+    "profile": {
+        "about": "Oil production general story. Eight Mr rock agreement industry baby.\nPersonal authority them stuff walk. Writer be middle wrong story their will.",
+        "bio": "Worker usually money south business. Agreement subject third high tough. Letter food weight doctor.\nMarriage future yet family history."
+    },
+    "currency": [
+        "MGA",
+        "Malagasy ariar"
+    ]
+}
