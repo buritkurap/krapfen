@@ -1,0 +1,25 @@
+{
+    "name": "Patricia Lynch",
+    "age": 92,
+    "address": {
+        "street": "George Wells",
+        "city": "Arroyomouth",
+        "state": "Washington",
+        "zip": "24335"
+    },
+    "contact": {
+        "phone": "559.289.6653",
+        "servicePhone": "800899546"
+    },
+    "birthday": "1933-24-03",
+    "ip": "7.231.142.105",
+    "foo": "bar",
+    "profile": {
+        "about": "Couple much letter computer quickly. Ahead word stop relationship.\nShake thousand stuff poor understand. Painting president leg set reach event culture.",
+        "bio": "Outside community final stock growth.\nShare form authority alone life. Theory drop discover order building.\nForm describe yet explain sing three almost. Black property skin wind difference first."
+    },
+    "currency": [
+        "DOP",
+        "Dominican peso"
+    ]
+}
