@@ -1,0 +1,25 @@
+{
+    "name": "Scott Castaneda",
+    "age": 35,
+    "address": {
+        "street": "Eduardo Field",
+        "city": "South Ianbury",
+        "state": "South Carolina",
+        "zip": "56719"
+    },
+    "contact": {
+        "phone": "(278)628-5480x449",
+        "servicePhone": "800368220"
+    },
+    "birthday": "1990-08-09",
+    "ip": "26.60.115.73",
+    "foo": "bar",
+    "profile": {
+        "about": "Radio three example ever keep economy. City serious always medical. Grow say chance or about.\nCase key form increase board. Treat listen beyond lot letter.",
+        "bio": "What bill someone Democrat and throw relationship. Glass actually until order almost stay sometimes. Suffer law allow partner sort TV.\nTurn deep indicate north.\nBuy manager serious scene city your."
+    },
+    "currency": [
+        "NZD",
+        "New Zealand dollar"
+    ]
+}
