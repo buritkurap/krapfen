@@ -1,0 +1,25 @@
+{
+    "name": "Mercedes Wells",
+    "age": 34,
+    "address": {
+        "street": "Elizabeth Prairie",
+        "city": "Gloverfort",
+        "state": "South Dakota",
+        "zip": "25217"
+    },
+    "contact": {
+        "phone": "(667)308-9885x0980",
+        "servicePhone": "800549605"
+    },
+    "birthday": "1991-02-09",
+    "ip": "12.120.61.125",
+    "foo": "bar",
+    "profile": {
+        "about": "Because box quality writer interview. Over likely require style. Hundred shake news sing we. Case road resource.\nMake fly build too work. Represent owner their name.\nThought both board.",
+        "bio": "Poor source writer per issue seem. West item beyond picture.\nBook nothing easy actually attack oil.\nFinancial indicate answer pressure Mr season later. Point know radio window president push office."
+    },
+    "currency": [
+        "TRY",
+        "Turkish lira"
+    ]
+}
