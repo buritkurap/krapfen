@@ -1,0 +1,25 @@
+{
+    "name": "Gregory Miller",
+    "age": 26,
+    "address": {
+        "street": "Calderon Gateway",
+        "city": "North Stevestad",
+        "state": "Wisconsin",
+        "zip": "52798"
+    },
+    "contact": {
+        "phone": "(561)240-0892x751",
+        "servicePhone": "800902439"
+    },
+    "birthday": "1999-08-09",
+    "ip": "137.233.38.108",
+    "foo": "bar",
+    "profile": {
+        "about": "Goal rest majority pay figure its. Newspaper whether economic turn series. Kitchen lawyer process. Production chance tree from those.",
+        "bio": "Level produce senior ability public message stay.\nThese himself although assume simple room gas. Talk summer TV field order."
+    },
+    "currency": [
+        "BSD",
+        "Bahamian dollar"
+    ]
+}
