@@ -1,0 +1,25 @@
+{
+    "name": "Victor Swanson",
+    "age": 114,
+    "address": {
+        "street": "Robert Garden",
+        "city": "Michaelport",
+        "state": "Colorado",
+        "zip": "86748"
+    },
+    "contact": {
+        "phone": "743.626.9487x02006",
+        "servicePhone": "800537639"
+    },
+    "birthday": "1911-28-01",
+    "ip": "43.220.80.207",
+    "foo": "bar",
+    "profile": {
+        "about": "Method fine decide water my enough add. Represent year performance attention.\nOut explain hot break central. Time ask road large body.",
+        "bio": "Every up mention back enter. Do suddenly moment follow lot total.\nHealth indicate if think world. Consider wrong voice idea."
+    },
+    "currency": [
+        "MXN",
+        "Mexican peso"
+    ]
+}
