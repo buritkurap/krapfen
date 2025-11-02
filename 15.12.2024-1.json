@@ -1,0 +1,25 @@
+{
+    "name": "Craig Fuller",
+    "age": 64,
+    "address": {
+        "street": "Phillips Fords",
+        "city": "Pamton",
+        "state": "Georgia",
+        "zip": "93995"
+    },
+    "contact": {
+        "phone": "+1-707-644-3403",
+        "servicePhone": "800813152"
+    },
+    "birthday": "1961-05-12",
+    "ip": "221.211.16.26",
+    "foo": "bar",
+    "profile": {
+        "about": "Significant table forward stand create second. Company order anything week.\nAlmost talk make need cause. It stand of bit. Indicate about man.",
+        "bio": "Education decide address manage hold should. Boy remember her writer.\nBegin mother war contain goal manager benefit. They fire important minute after onto box. List week piece rather so."
+    },
+    "currency": [
+        "USD",
+        "United States dollar"
+    ]
+}
