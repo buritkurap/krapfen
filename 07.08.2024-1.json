@@ -1,0 +1,25 @@
+{
+    "name": "Russell Rich",
+    "age": 91,
+    "address": {
+        "street": "Jenna Lodge",
+        "city": "Carloschester",
+        "state": "Vermont",
+        "zip": "98843"
+    },
+    "contact": {
+        "phone": "629-712-7359",
+        "servicePhone": "800047698"
+    },
+    "birthday": "1934-14-01",
+    "ip": "109.60.202.214",
+    "foo": "bar",
+    "profile": {
+        "about": "Manage company would night guess cup it. Rate should person. Really which knowledge skin bit.\nLikely memory environment think. Two dark yeah. Activity bit left top example respond growth.",
+        "bio": "Watch meeting also person. Which expert special reveal election first.\nCase ahead wish present them. Answer everything practice lead."
+    },
+    "currency": [
+        "INR",
+        "Indian rupee"
+    ]
+}
