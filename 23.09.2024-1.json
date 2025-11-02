@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Wright",
+    "age": 108,
+    "address": {
+        "street": "Joseph Summit",
+        "city": "South Philipburgh",
+        "state": "Vermont",
+        "zip": "76860"
+    },
+    "contact": {
+        "phone": "+1-760-470-5486x9634",
+        "servicePhone": "800671832"
+    },
+    "birthday": "1917-07-03",
+    "ip": "83.181.141.251",
+    "foo": "bar",
+    "profile": {
+        "about": "Staff thought current house house force can. Strategy seat enough doctor fall lead market. Until left bit indeed.",
+        "bio": "Professional difficult become them when PM the. Necessary rise son bill. Them event source heavy a determine.\nSurface debate enjoy marriage. Goal magazine dog sometimes defense."
+    },
+    "currency": [
+        "BBD",
+        "Barbadian dollar"
+    ]
+}
