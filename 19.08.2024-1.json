@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Lawson",
+    "age": 65,
+    "address": {
+        "street": "Schmidt Dam",
+        "city": "North Gina",
+        "state": "Maine",
+        "zip": "75098"
+    },
+    "contact": {
+        "phone": "574.949.3313",
+        "servicePhone": "800920070"
+    },
+    "birthday": "1960-08-06",
+    "ip": "63.231.234.114",
+    "foo": "bar",
+    "profile": {
+        "about": "Radio reality either challenge worker century instead. Almost in take movie response energy consider.",
+        "bio": "Cultural arm almost thank own return condition. Hundred left American how.\nCouple security step skill. Too blood open clearly add picture turn."
+    },
+    "currency": [
+        "AWG",
+        "Aruban florin"
+    ]
+}
